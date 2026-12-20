@@ -2,6 +2,8 @@
 
 **One pickup. Two shelters. Every blanket counted.**
 
+Winter Hacks 2026 · Divyanshu Kumar · Solo participant and team leader
+
 A small winter drive needs to know what is still at the collection point, who has collected it and what a shelter actually received. Blanket Run tracks blankets and winter jackets through those handoffs.
 
 Try the difficult case. Two people claim the same 12 blankets. After pickup the first shelter needs only five. The driver still has all 12. A second shelter can receive the extra seven without a second collection trip.
@@ -71,7 +73,7 @@ A single serialized drive is a deliberate small-team tradeoff. The server sends 
 
 - [Problem research and comparison of the six ideas](docs/RESEARCH.md)
 - [Verification record](docs/VERIFICATION.md)
-- [Video captions](docs/BlanketRun.srt)
+- [Indian English demo captions](docs/BlanketRun.srt)
 - [Credits and disclosure](CREDITS.md)
 
 OpenAI ChatGPT/Codex assisted with research, design, implementation, tests, documentation and demo production. The video uses synthetic narration. See the credits for third-party licenses.
